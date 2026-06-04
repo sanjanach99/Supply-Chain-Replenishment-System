@@ -1,0 +1,282 @@
+sku_id,product_name,category,abc_class,warehouse_id,current_stock,supplier_lead_time_days,avg_daily_demand,reorder_point,maximum_capacity,inventory_status,recommended_order_quantity
+SKU-0001,Product 1,Automotive,B,WH-East,55,5,1.37,34,136,HEALTHY,0
+SKU-0001,Product 1,Automotive,B,WH-North,63,5,1.31,34,136,HEALTHY,0
+SKU-0001,Product 1,Automotive,B,WH-South,66,5,1.08,34,136,HEALTHY,0
+SKU-0002,Product 2,Apparel,A,WH-East,86,7,0.6,33,132,HEALTHY,0
+SKU-0002,Product 2,Apparel,A,WH-North,0,7,1.11,33,132,OUT OF STOCK,132
+SKU-0002,Product 2,Apparel,A,WH-South,47,7,1.23,33,132,HEALTHY,0
+SKU-0003,Product 3,Office Supplies,B,WH-East,71,10,0.56,33,132,HEALTHY,0
+SKU-0003,Product 3,Office Supplies,B,WH-North,90,10,0.99,33,132,HEALTHY,0
+SKU-0003,Product 3,Office Supplies,B,WH-South,1,10,0.7,33,132,REORDER,131
+SKU-0004,Product 4,Office Supplies,C,WH-East,26,3,0.13,7,28,HEALTHY,0
+SKU-0004,Product 4,Office Supplies,C,WH-North,8,3,0.13,7,28,HEALTHY,0
+SKU-0004,Product 4,Office Supplies,C,WH-South,0,3,0.22,7,28,OUT OF STOCK,28
+SKU-0005,Product 5,Electronics,C,WH-East,5,10,0.38,24,96,REORDER,91
+SKU-0005,Product 5,Electronics,C,WH-North,90,10,0.49,24,96,HEALTHY,0
+SKU-0005,Product 5,Electronics,C,WH-South,59,10,0.67,24,96,HEALTHY,0
+SKU-0006,Product 6,Apparel,B,WH-East,52,14,0.17,19,76,HEALTHY,0
+SKU-0006,Product 6,Apparel,B,WH-North,4,14,0.58,19,76,REORDER,72
+SKU-0006,Product 6,Apparel,B,WH-South,16,14,0.14,19,76,REORDER,60
+SKU-0007,Product 7,Apparel,C,WH-East,12,3,0.06,5,20,HEALTHY,0
+SKU-0007,Product 7,Apparel,C,WH-South,4,3,0.03,5,20,REORDER,16
+SKU-0008,Product 8,Automotive,C,WH-East,28,5,0.61,21,84,HEALTHY,0
+SKU-0008,Product 8,Automotive,C,WH-North,69,5,0.6,21,84,HEALTHY,0
+SKU-0008,Product 8,Automotive,C,WH-South,30,5,0.81,21,84,HEALTHY,0
+SKU-0009,Product 9,Automotive,B,WH-East,0,7,0.22,16,64,OUT OF STOCK,64
+SKU-0009,Product 9,Automotive,B,WH-North,13,7,0.29,16,64,REORDER,51
+SKU-0009,Product 9,Automotive,B,WH-South,57,7,0.74,16,64,HEALTHY,0
+SKU-0010,Product 10,Electronics,A,WH-East,284,21,1.36,99,396,HEALTHY,0
+SKU-0010,Product 10,Electronics,A,WH-North,122,21,1.06,99,396,HEALTHY,0
+SKU-0010,Product 10,Electronics,A,WH-South,26,21,1.56,99,396,REORDER,370
+SKU-0011,Product 11,Home Appliances,C,WH-East,305,10,2.9,110,440,HEALTHY,0
+SKU-0011,Product 11,Home Appliances,C,WH-North,238,10,2.57,110,440,HEALTHY,0
+SKU-0011,Product 11,Home Appliances,C,WH-South,317,10,2.63,110,440,HEALTHY,0
+SKU-0012,Product 12,Home Appliances,A,WH-East,14,21,0.52,46,184,REORDER,170
+SKU-0012,Product 12,Home Appliances,A,WH-North,158,21,0.66,46,184,HEALTHY,0
+SKU-0012,Product 12,Home Appliances,A,WH-South,54,21,0.57,46,184,HEALTHY,0
+SKU-0013,Product 13,Automotive,A,WH-East,31,5,0.32,11,44,HEALTHY,0
+SKU-0013,Product 13,Automotive,A,WH-North,9,5,0.11,11,44,REORDER,35
+SKU-0013,Product 13,Automotive,A,WH-South,30,5,0.43,11,44,HEALTHY,0
+SKU-0014,Product 14,Office Supplies,C,WH-East,8,14,0.05,5,20,HEALTHY,0
+SKU-0014,Product 14,Office Supplies,C,WH-North,7,14,0.01,5,20,HEALTHY,0
+SKU-0015,Product 15,Electronics,A,WH-East,115,3,1.9,31,124,HEALTHY,0
+SKU-0015,Product 15,Electronics,A,WH-North,72,3,1.46,31,124,HEALTHY,0
+SKU-0015,Product 15,Electronics,A,WH-South,85,3,1.24,31,124,HEALTHY,0
+SKU-0016,Product 16,Electronics,B,WH-East,37,3,1.88,35,140,HEALTHY,0
+SKU-0016,Product 16,Electronics,B,WH-North,31,3,1.93,35,140,REORDER,109
+SKU-0016,Product 16,Electronics,B,WH-South,117,3,1.27,35,140,HEALTHY,0
+SKU-0017,Product 17,Apparel,C,WH-East,29,5,0.23,8,32,HEALTHY,0
+SKU-0017,Product 17,Apparel,C,WH-North,0,5,0.04,8,32,OUT OF STOCK,32
+SKU-0017,Product 17,Apparel,C,WH-South,25,5,0.19,8,32,HEALTHY,0
+SKU-0018,Product 18,Electronics,B,WH-East,67,3,1.12,21,84,HEALTHY,0
+SKU-0018,Product 18,Electronics,B,WH-North,7,3,0.62,21,84,REORDER,77
+SKU-0018,Product 18,Electronics,B,WH-South,25,3,1.18,21,84,HEALTHY,0
+SKU-0019,Product 19,Office Supplies,C,WH-East,12,3,0.14,5,20,HEALTHY,0
+SKU-0019,Product 19,Office Supplies,C,WH-North,18,3,0.16,5,20,HEALTHY,0
+SKU-0020,Product 20,Apparel,A,WH-East,26,5,0.19,7,28,HEALTHY,0
+SKU-0020,Product 20,Apparel,A,WH-South,21,5,0.17,7,28,HEALTHY,0
+SKU-0021,Product 21,Apparel,C,WH-East,26,14,0.07,11,44,HEALTHY,0
+SKU-0021,Product 21,Apparel,C,WH-North,2,14,0.35,11,44,REORDER,42
+SKU-0022,Product 22,Apparel,A,WH-East,13,10,0.37,14,56,REORDER,43
+SKU-0022,Product 22,Apparel,A,WH-North,22,10,0.28,14,56,HEALTHY,0
+SKU-0022,Product 22,Apparel,A,WH-South,0,10,0.09,14,56,OUT OF STOCK,56
+SKU-0023,Product 23,Office Supplies,A,WH-East,455,10,4.57,170,680,HEALTHY,0
+SKU-0023,Product 23,Office Supplies,A,WH-North,73,10,4.32,170,680,REORDER,607
+SKU-0023,Product 23,Office Supplies,A,WH-South,255,10,3.82,170,680,HEALTHY,0
+SKU-0024,Product 24,Office Supplies,A,WH-East,55,5,0.71,24,96,HEALTHY,0
+SKU-0024,Product 24,Office Supplies,A,WH-North,29,5,1.03,24,96,HEALTHY,0
+SKU-0024,Product 24,Office Supplies,A,WH-South,10,5,0.79,24,96,REORDER,86
+SKU-0025,Product 25,Home Appliances,C,WH-East,47,10,0.14,16,64,HEALTHY,0
+SKU-0025,Product 25,Home Appliances,C,WH-North,39,10,0.21,16,64,HEALTHY,0
+SKU-0025,Product 25,Home Appliances,C,WH-South,0,10,0.61,16,64,OUT OF STOCK,64
+SKU-0026,Product 26,Automotive,A,WH-East,7,5,0.89,24,96,REORDER,89
+SKU-0026,Product 26,Automotive,A,WH-North,63,5,0.88,24,96,HEALTHY,0
+SKU-0026,Product 26,Automotive,A,WH-South,4,5,0.66,24,96,REORDER,92
+SKU-0027,Product 27,Automotive,A,WH-East,218,7,2.05,63,252,HEALTHY,0
+SKU-0027,Product 27,Automotive,A,WH-North,200,7,1.55,63,252,HEALTHY,0
+SKU-0027,Product 27,Automotive,A,WH-South,32,7,2.29,63,252,REORDER,220
+SKU-0028,Product 28,Electronics,A,WH-East,75,7,2.33,81,324,REORDER,249
+SKU-0028,Product 28,Electronics,A,WH-North,98,7,2.59,81,324,HEALTHY,0
+SKU-0028,Product 28,Electronics,A,WH-South,288,7,2.75,81,324,HEALTHY,0
+SKU-0029,Product 29,Electronics,C,WH-East,16,7,0.07,5,20,HEALTHY,0
+SKU-0029,Product 29,Electronics,C,WH-North,18,7,0.05,5,20,HEALTHY,0
+SKU-0030,Product 30,Electronics,C,WH-East,8,10,0.18,15,60,REORDER,52
+SKU-0030,Product 30,Electronics,C,WH-North,31,10,0.44,15,60,HEALTHY,0
+SKU-0030,Product 30,Electronics,C,WH-South,22,10,0.25,15,60,HEALTHY,0
+SKU-0031,Product 31,Home Appliances,C,WH-East,23,7,0.07,6,24,HEALTHY,0
+SKU-0031,Product 31,Home Appliances,C,WH-North,2,7,0.11,6,24,REORDER,22
+SKU-0031,Product 31,Home Appliances,C,WH-South,12,7,0.11,6,24,HEALTHY,0
+SKU-0032,Product 32,Electronics,C,WH-East,10,3,0.18,9,36,HEALTHY,0
+SKU-0032,Product 32,Electronics,C,WH-North,2,3,0.18,9,36,REORDER,34
+SKU-0032,Product 32,Electronics,C,WH-South,21,3,0.54,9,36,HEALTHY,0
+SKU-0033,Product 33,Electronics,C,WH-East,42,21,0.2,16,64,HEALTHY,0
+SKU-0033,Product 33,Electronics,C,WH-North,5,21,0.19,16,64,REORDER,59
+SKU-0033,Product 33,Electronics,C,WH-South,46,21,0.11,16,64,HEALTHY,0
+SKU-0034,Product 34,Automotive,A,WH-East,0,21,0.81,58,232,OUT OF STOCK,232
+SKU-0034,Product 34,Automotive,A,WH-North,200,21,0.89,58,232,HEALTHY,0
+SKU-0034,Product 34,Automotive,A,WH-South,216,21,0.56,58,232,HEALTHY,0
+SKU-0035,Product 35,Office Supplies,C,WH-East,12,3,0.18,9,36,HEALTHY,0
+SKU-0035,Product 35,Office Supplies,C,WH-North,17,3,0.36,9,36,HEALTHY,0
+SKU-0035,Product 35,Office Supplies,C,WH-South,34,3,0.37,9,36,HEALTHY,0
+SKU-0036,Product 36,Electronics,C,WH-East,39,10,0.14,13,52,HEALTHY,0
+SKU-0036,Product 36,Electronics,C,WH-North,3,10,0.33,13,52,REORDER,49
+SKU-0036,Product 36,Electronics,C,WH-South,26,10,0.22,13,52,HEALTHY,0
+SKU-0037,Product 37,Automotive,C,WH-East,31,7,0.58,15,60,HEALTHY,0
+SKU-0037,Product 37,Automotive,C,WH-North,31,7,0.36,15,60,HEALTHY,0
+SKU-0037,Product 37,Automotive,C,WH-South,48,7,0.12,15,60,HEALTHY,0
+SKU-0038,Product 38,Automotive,C,WH-East,9,5,0.58,15,60,REORDER,51
+SKU-0038,Product 38,Automotive,C,WH-North,54,5,0.57,15,60,HEALTHY,0
+SKU-0038,Product 38,Automotive,C,WH-South,16,5,0.23,15,60,HEALTHY,0
+SKU-0039,Product 39,Electronics,C,WH-East,69,21,0.29,26,104,HEALTHY,0
+SKU-0039,Product 39,Electronics,C,WH-North,21,21,0.42,26,104,REORDER,83
+SKU-0039,Product 39,Electronics,C,WH-South,0,21,0.24,26,104,OUT OF STOCK,104
+SKU-0040,Product 40,Home Appliances,B,WH-East,24,3,0.14,9,36,HEALTHY,0
+SKU-0040,Product 40,Home Appliances,B,WH-North,7,3,0.38,9,36,REORDER,29
+SKU-0040,Product 40,Home Appliances,B,WH-South,34,3,0.41,9,36,HEALTHY,0
+SKU-0042,Product 42,Office Supplies,C,WH-East,0,7,0.19,9,36,OUT OF STOCK,36
+SKU-0042,Product 42,Office Supplies,C,WH-North,27,7,0.18,9,36,HEALTHY,0
+SKU-0042,Product 42,Office Supplies,C,WH-South,0,7,0.13,9,36,OUT OF STOCK,36
+SKU-0043,Product 43,Apparel,C,WH-East,23,3,0.49,11,44,HEALTHY,0
+SKU-0043,Product 43,Apparel,C,WH-North,17,3,0.38,11,44,HEALTHY,0
+SKU-0043,Product 43,Apparel,C,WH-South,33,3,0.28,11,44,HEALTHY,0
+SKU-0044,Product 44,Automotive,A,WH-East,61,10,0.72,28,112,HEALTHY,0
+SKU-0044,Product 44,Automotive,A,WH-North,0,10,0.52,28,112,OUT OF STOCK,112
+SKU-0044,Product 44,Automotive,A,WH-South,0,10,0.63,28,112,OUT OF STOCK,112
+SKU-0045,Product 45,Apparel,B,WH-East,34,5,0.06,10,40,HEALTHY,0
+SKU-0045,Product 45,Apparel,B,WH-North,1,5,0.29,10,40,REORDER,39
+SKU-0045,Product 45,Apparel,B,WH-South,11,5,0.32,10,40,HEALTHY,0
+SKU-0046,Product 46,Home Appliances,C,WH-East,14,10,0.18,10,40,HEALTHY,0
+SKU-0046,Product 46,Home Appliances,C,WH-North,34,10,0.14,10,40,HEALTHY,0
+SKU-0046,Product 46,Home Appliances,C,WH-South,11,10,0.08,10,40,HEALTHY,0
+SKU-0047,Product 47,Electronics,B,WH-East,0,7,0.08,6,24,OUT OF STOCK,24
+SKU-0047,Product 47,Electronics,B,WH-North,8,7,0.03,6,24,HEALTHY,0
+SKU-0047,Product 47,Electronics,B,WH-South,23,7,0.04,6,24,HEALTHY,0
+SKU-0048,Product 48,Electronics,A,WH-East,177,21,2.27,167,668,HEALTHY,0
+SKU-0048,Product 48,Electronics,A,WH-North,449,21,2.25,167,668,HEALTHY,0
+SKU-0048,Product 48,Electronics,A,WH-South,106,21,2.24,167,668,REORDER,562
+SKU-0049,Product 49,Office Supplies,A,WH-East,26,14,0.37,23,92,HEALTHY,0
+SKU-0049,Product 49,Office Supplies,A,WH-North,20,14,0.54,23,92,REORDER,72
+SKU-0049,Product 49,Office Supplies,A,WH-South,40,14,0.22,23,92,HEALTHY,0
+SKU-0050,Product 50,Electronics,C,WH-East,95,14,0.88,47,188,HEALTHY,0
+SKU-0050,Product 50,Electronics,C,WH-North,162,14,0.69,47,188,HEALTHY,0
+SKU-0050,Product 50,Electronics,C,WH-South,123,14,0.94,47,188,HEALTHY,0
+SKU-0051,Product 51,Apparel,B,WH-East,88,10,1.51,68,272,HEALTHY,0
+SKU-0051,Product 51,Apparel,B,WH-North,150,10,1.33,68,272,HEALTHY,0
+SKU-0051,Product 51,Apparel,B,WH-South,0,10,2.14,68,272,OUT OF STOCK,272
+SKU-0052,Product 52,Automotive,C,WH-East,12,10,0.04,9,36,HEALTHY,0
+SKU-0052,Product 52,Automotive,C,WH-North,26,10,0.27,9,36,HEALTHY,0
+SKU-0052,Product 52,Automotive,C,WH-South,15,10,0.08,9,36,HEALTHY,0
+SKU-0053,Product 53,Electronics,B,WH-East,129,7,1.67,50,200,HEALTHY,0
+SKU-0053,Product 53,Electronics,B,WH-North,81,7,1.48,50,200,HEALTHY,0
+SKU-0053,Product 53,Electronics,B,WH-South,1,7,1.48,50,200,REORDER,199
+SKU-0054,Product 54,Automotive,C,WH-East,61,3,0.64,17,68,HEALTHY,0
+SKU-0054,Product 54,Automotive,C,WH-North,15,3,0.83,17,68,REORDER,53
+SKU-0054,Product 54,Automotive,C,WH-South,18,3,0.76,17,68,HEALTHY,0
+SKU-0055,Product 55,Apparel,C,WH-East,21,5,0.13,6,24,HEALTHY,0
+SKU-0055,Product 55,Apparel,C,WH-North,16,5,0.03,6,24,HEALTHY,0
+SKU-0055,Product 55,Apparel,C,WH-South,13,5,0.06,6,24,HEALTHY,0
+SKU-0056,Product 56,Apparel,C,WH-East,0,21,0.33,30,120,OUT OF STOCK,120
+SKU-0056,Product 56,Apparel,C,WH-North,47,21,0.39,30,120,HEALTHY,0
+SKU-0056,Product 56,Apparel,C,WH-South,44,21,0.35,30,120,HEALTHY,0
+SKU-0057,Product 57,Home Appliances,A,WH-East,30,3,0.82,23,92,HEALTHY,0
+SKU-0057,Product 57,Home Appliances,A,WH-North,37,3,1.28,23,92,HEALTHY,0
+SKU-0057,Product 57,Home Appliances,A,WH-South,0,3,0.9,23,92,OUT OF STOCK,92
+SKU-0058,Product 58,Electronics,C,WH-East,36,5,0.36,14,56,HEALTHY,0
+SKU-0058,Product 58,Electronics,C,WH-North,5,5,0.46,14,56,REORDER,51
+SKU-0058,Product 58,Electronics,C,WH-South,39,5,0.43,14,56,HEALTHY,0
+SKU-0059,Product 59,Apparel,A,WH-East,44,3,3.01,63,252,REORDER,208
+SKU-0059,Product 59,Apparel,A,WH-North,199,3,3.33,63,252,HEALTHY,0
+SKU-0059,Product 59,Apparel,A,WH-South,0,3,3.44,63,252,OUT OF STOCK,252
+SKU-0060,Product 60,Automotive,C,WH-East,95,21,0.5,32,128,HEALTHY,0
+SKU-0060,Product 60,Automotive,C,WH-North,55,21,0.34,32,128,HEALTHY,0
+SKU-0060,Product 60,Automotive,C,WH-South,20,21,0.3,32,128,REORDER,108
+SKU-0061,Product 61,Automotive,C,WH-East,85,21,0.89,67,268,HEALTHY,0
+SKU-0061,Product 61,Automotive,C,WH-North,139,21,0.78,67,268,HEALTHY,0
+SKU-0061,Product 61,Automotive,C,WH-South,17,21,0.97,67,268,REORDER,251
+SKU-0062,Product 62,Apparel,B,WH-East,12,5,0.19,11,44,HEALTHY,0
+SKU-0062,Product 62,Apparel,B,WH-North,13,5,0.54,11,44,HEALTHY,0
+SKU-0062,Product 62,Apparel,B,WH-South,42,5,0.13,11,44,HEALTHY,0
+SKU-0063,Product 63,Home Appliances,A,WH-East,306,21,1.24,91,364,HEALTHY,0
+SKU-0063,Product 63,Home Appliances,A,WH-North,286,21,1.52,91,364,HEALTHY,0
+SKU-0063,Product 63,Home Appliances,A,WH-South,40,21,0.89,91,364,REORDER,324
+SKU-0064,Product 64,Apparel,A,WH-East,35,10,0.84,36,144,REORDER,109
+SKU-0064,Product 64,Apparel,A,WH-North,29,10,0.55,36,144,REORDER,115
+SKU-0064,Product 64,Apparel,A,WH-South,29,10,1.08,36,144,REORDER,115
+SKU-0065,Product 65,Automotive,C,WH-East,13,10,0.06,6,24,HEALTHY,0
+SKU-0065,Product 65,Automotive,C,WH-North,12,10,0.09,6,24,HEALTHY,0
+SKU-0065,Product 65,Automotive,C,WH-South,4,10,0.02,6,24,REORDER,20
+SKU-0066,Product 66,Apparel,C,WH-East,4,10,0.06,5,20,REORDER,16
+SKU-0067,Product 67,Home Appliances,C,WH-East,0,10,0.07,7,28,OUT OF STOCK,28
+SKU-0067,Product 67,Home Appliances,C,WH-North,22,10,0.14,7,28,HEALTHY,0
+SKU-0067,Product 67,Home Appliances,C,WH-South,10,10,0.06,7,28,HEALTHY,0
+SKU-0068,Product 68,Home Appliances,C,WH-East,18,3,0.02,5,20,HEALTHY,0
+SKU-0070,Product 70,Electronics,C,WH-East,46,14,0.7,40,160,HEALTHY,0
+SKU-0070,Product 70,Electronics,C,WH-North,0,14,0.63,40,160,OUT OF STOCK,160
+SKU-0070,Product 70,Electronics,C,WH-South,30,14,0.79,40,160,REORDER,130
+SKU-0071,Product 71,Office Supplies,B,WH-East,107,14,0.46,34,136,HEALTHY,0
+SKU-0071,Product 71,Office Supplies,B,WH-North,79,14,0.48,34,136,HEALTHY,0
+SKU-0071,Product 71,Office Supplies,B,WH-South,58,14,0.83,34,136,HEALTHY,0
+SKU-0072,Product 72,Electronics,B,WH-East,0,21,1.09,75,300,OUT OF STOCK,300
+SKU-0072,Product 72,Electronics,B,WH-North,176,21,0.94,75,300,HEALTHY,0
+SKU-0072,Product 72,Electronics,B,WH-South,195,21,0.93,75,300,HEALTHY,0
+SKU-0073,Product 73,Automotive,B,WH-East,226,14,1.32,99,396,HEALTHY,0
+SKU-0073,Product 73,Automotive,B,WH-North,182,14,2.48,99,396,HEALTHY,0
+SKU-0073,Product 73,Automotive,B,WH-South,232,14,1.79,99,396,HEALTHY,0
+SKU-0074,Product 74,Automotive,B,WH-East,8,5,0.66,19,76,REORDER,68
+SKU-0074,Product 74,Automotive,B,WH-North,13,5,0.51,19,76,REORDER,63
+SKU-0074,Product 74,Automotive,B,WH-South,15,5,0.78,19,76,REORDER,61
+SKU-0075,Product 75,Office Supplies,C,WH-East,33,7,0.88,33,132,REORDER,99
+SKU-0075,Product 75,Office Supplies,C,WH-North,107,7,1.03,33,132,HEALTHY,0
+SKU-0075,Product 75,Office Supplies,C,WH-South,24,7,1.03,33,132,REORDER,108
+SKU-0076,Product 76,Home Appliances,B,WH-East,24,5,1.09,25,100,REORDER,76
+SKU-0076,Product 76,Home Appliances,B,WH-North,56,5,0.84,25,100,HEALTHY,0
+SKU-0076,Product 76,Home Appliances,B,WH-South,0,5,0.71,25,100,OUT OF STOCK,100
+SKU-0077,Product 77,Electronics,C,WH-East,10,10,0.12,15,60,REORDER,50
+SKU-0077,Product 77,Electronics,C,WH-North,38,10,0.3,15,60,HEALTHY,0
+SKU-0077,Product 77,Electronics,C,WH-South,48,10,0.41,15,60,HEALTHY,0
+SKU-0078,Product 78,Home Appliances,C,WH-East,21,7,0.12,10,40,HEALTHY,0
+SKU-0078,Product 78,Home Appliances,C,WH-North,0,7,0.24,10,40,OUT OF STOCK,40
+SKU-0078,Product 78,Home Appliances,C,WH-South,14,7,0.24,10,40,HEALTHY,0
+SKU-0079,Product 79,Office Supplies,C,WH-East,29,7,0.22,10,40,HEALTHY,0
+SKU-0079,Product 79,Office Supplies,C,WH-North,1,7,0.12,10,40,REORDER,39
+SKU-0079,Product 79,Office Supplies,C,WH-South,1,7,0.26,10,40,REORDER,39
+SKU-0080,Product 80,Automotive,C,WH-East,22,14,0.19,14,56,HEALTHY,0
+SKU-0080,Product 80,Automotive,C,WH-North,17,14,0.25,14,56,HEALTHY,0
+SKU-0080,Product 80,Automotive,C,WH-South,20,14,0.14,14,56,HEALTHY,0
+SKU-0081,Product 81,Apparel,C,WH-East,60,14,0.25,19,76,HEALTHY,0
+SKU-0081,Product 81,Apparel,C,WH-North,51,14,0.34,19,76,HEALTHY,0
+SKU-0081,Product 81,Apparel,C,WH-South,0,14,0.28,19,76,OUT OF STOCK,76
+SKU-0082,Product 82,Home Appliances,C,WH-East,27,10,0.19,11,44,HEALTHY,0
+SKU-0082,Product 82,Home Appliances,C,WH-North,31,10,0.14,11,44,HEALTHY,0
+SKU-0082,Product 82,Home Appliances,C,WH-South,35,10,0.22,11,44,HEALTHY,0
+SKU-0083,Product 83,Home Appliances,B,WH-East,72,10,1.46,66,264,HEALTHY,0
+SKU-0083,Product 83,Home Appliances,B,WH-North,206,10,1.38,66,264,HEALTHY,0
+SKU-0083,Product 83,Home Appliances,B,WH-South,69,10,1.92,66,264,HEALTHY,0
+SKU-0084,Product 84,Electronics,C,WH-East,61,3,1.04,23,92,HEALTHY,0
+SKU-0084,Product 84,Electronics,C,WH-North,46,3,1.19,23,92,HEALTHY,0
+SKU-0084,Product 84,Electronics,C,WH-South,35,3,0.96,23,92,HEALTHY,0
+SKU-0085,Product 85,Apparel,C,WH-East,5,21,0.18,10,40,REORDER,35
+SKU-0085,Product 85,Apparel,C,WH-North,0,21,0.04,10,40,OUT OF STOCK,40
+SKU-0085,Product 85,Apparel,C,WH-South,0,21,0.03,10,40,OUT OF STOCK,40
+SKU-0086,Product 86,Office Supplies,B,WH-East,37,7,0.18,10,40,HEALTHY,0
+SKU-0086,Product 86,Office Supplies,B,WH-North,23,7,0.29,10,40,HEALTHY,0
+SKU-0086,Product 86,Office Supplies,B,WH-South,0,7,0.16,10,40,OUT OF STOCK,40
+SKU-0087,Product 87,Electronics,C,WH-South,0,3,0.08,5,20,OUT OF STOCK,20
+SKU-0088,Product 88,Office Supplies,C,WH-East,35,3,0.16,11,44,HEALTHY,0
+SKU-0088,Product 88,Office Supplies,C,WH-North,7,3,0.45,11,44,REORDER,37
+SKU-0088,Product 88,Office Supplies,C,WH-South,6,3,0.53,11,44,REORDER,38
+SKU-0089,Product 89,Apparel,A,WH-East,32,10,0.4,19,76,HEALTHY,0
+SKU-0089,Product 89,Apparel,A,WH-North,48,10,0.33,19,76,HEALTHY,0
+SKU-0089,Product 89,Apparel,A,WH-South,60,10,0.44,19,76,HEALTHY,0
+SKU-0090,Product 90,Apparel,B,WH-East,214,10,1.06,55,220,HEALTHY,0
+SKU-0090,Product 90,Apparel,B,WH-North,190,10,1.48,55,220,HEALTHY,0
+SKU-0090,Product 90,Apparel,B,WH-South,72,10,1.39,55,220,HEALTHY,0
+SKU-0091,Product 91,Electronics,C,WH-East,36,3,0.33,11,44,HEALTHY,0
+SKU-0091,Product 91,Electronics,C,WH-North,17,3,0.18,11,44,HEALTHY,0
+SKU-0091,Product 91,Electronics,C,WH-South,37,3,0.52,11,44,HEALTHY,0
+SKU-0092,Product 92,Office Supplies,B,WH-East,62,5,1.1,31,124,HEALTHY,0
+SKU-0092,Product 92,Office Supplies,B,WH-North,61,5,1.16,31,124,HEALTHY,0
+SKU-0092,Product 92,Office Supplies,B,WH-South,26,5,1.1,31,124,REORDER,98
+SKU-0093,Product 93,Office Supplies,B,WH-East,285,10,3.13,99,396,HEALTHY,0
+SKU-0093,Product 93,Office Supplies,B,WH-North,223,10,1.81,99,396,HEALTHY,0
+SKU-0093,Product 93,Office Supplies,B,WH-South,52,10,2.37,99,396,REORDER,344
+SKU-0094,Product 94,Electronics,C,WH-East,0,21,0.13,9,36,OUT OF STOCK,36
+SKU-0094,Product 94,Electronics,C,WH-South,30,21,0.06,9,36,HEALTHY,0
+SKU-0095,Product 95,Office Supplies,A,WH-East,4,5,0.89,30,120,REORDER,116
+SKU-0095,Product 95,Office Supplies,A,WH-North,45,5,1.39,30,120,HEALTHY,0
+SKU-0095,Product 95,Office Supplies,A,WH-South,82,5,1.02,30,120,HEALTHY,0
+SKU-0096,Product 96,Office Supplies,C,WH-East,91,14,0.44,26,104,HEALTHY,0
+SKU-0096,Product 96,Office Supplies,C,WH-North,35,14,0.43,26,104,HEALTHY,0
+SKU-0096,Product 96,Office Supplies,C,WH-South,0,14,0.43,26,104,OUT OF STOCK,104
+SKU-0097,Product 97,Electronics,C,WH-East,88,14,0.5,30,120,HEALTHY,0
+SKU-0097,Product 97,Electronics,C,WH-North,98,14,0.37,30,120,HEALTHY,0
+SKU-0097,Product 97,Electronics,C,WH-South,23,14,0.63,30,120,REORDER,97
+SKU-0098,Product 98,Automotive,B,WH-East,66,10,0.32,18,72,HEALTHY,0
+SKU-0098,Product 98,Automotive,B,WH-North,41,10,0.14,18,72,HEALTHY,0
+SKU-0098,Product 98,Automotive,B,WH-South,61,10,0.56,18,72,HEALTHY,0
+SKU-0099,Product 99,Apparel,A,WH-East,179,14,0.76,48,192,HEALTHY,0
+SKU-0099,Product 99,Apparel,A,WH-North,96,14,0.63,48,192,HEALTHY,0
+SKU-0099,Product 99,Apparel,A,WH-South,142,14,1.25,48,192,HEALTHY,0
+SKU-0100,Product 100,Office Supplies,A,WH-East,117,14,0.86,34,136,HEALTHY,0
+SKU-0100,Product 100,Office Supplies,A,WH-North,17,14,0.42,34,136,REORDER,119
+SKU-0100,Product 100,Office Supplies,A,WH-South,6,14,0.49,34,136,REORDER,130
